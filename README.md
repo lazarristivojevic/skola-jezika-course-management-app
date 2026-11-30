@@ -39,6 +39,34 @@ Java 21, Swing, JPA 2.2, Hibernate, Oracle Database, Eclipse.
 
 The original user interface is in Serbian. The database connection requires a compatible Oracle schema.
 
+## Application screenshots
+
+These screenshots were taken while the original university database was available. Other students' names have been redacted.
+
+### Main menu
+
+![Main menu](images/main-window.png)
+
+### Add student
+
+![Add student](images/add-student.png)
+
+### Delete student
+
+![Delete student](images/delete-student.png)
+
+### Course enrolment
+
+![Course enrolment](images/enrolment.png)
+
+### Course selection
+
+![Course selection](images/course-selection.png)
+
+### Course participants
+
+![Course participants](images/course-students.png)
+
 ## Author
 
 Lazar Ristivojević – Information Technology student
