@@ -1,44 +1,46 @@
-# Škola Jezika – Course Management Application
+# Language School – Course Management Application
 
-## O projektu
-Škola Jezika je desktop aplikacija razvijena u Javi za upravljanje kursevima, polaznicima i predavačima.  
-Projekat je realizovan u okviru predmeta Baze podataka 2 na studijama Informacionih tehnologija.  
-Omogućava CRUD operacije nad entitetima i rad sa relacionom bazom podataka (Oracle).  
+[English](README.md) | [Srpski](README.sr.md)
 
-Projekat je namenjen za vežbanje objektno-orijentisanog dizajna, rada sa bazama podataka i GUI razvojem (Swing).  
+## About the project
 
----
+A Java desktop application developed for the Databases 2 course during my Information Technology studies at the University of Novi Sad. The project focuses on managing language school students and course enrolments using a relational database and JPA.
 
-## Tehnologije
-* Jezik: Java  
-* GUI: Swing (poznajem i JavaFX)  
-* IDE: Eclipse (poznajem i IntelliJ IDEA Ultimate)  
-* Baze podataka: Oracle (poznajem i MySQL)  
-* ORM: JPA (Hibernate)  
-* Kontrola verzija: Git & GitHub  
+## Features
 
----
+- Add and delete students.
+- Enrol students in courses and check for duplicate enrolments.
+- View students enrolled in a selected course.
+- Map database entities and relationships using JPA.
+- Use JPQL queries and transactions for database operations.
 
-## Funkcionalnosti
-* Dodavanje, brisanje i izmena kurseva  
-* Upravljanje polaznicima i predavačima  
-* Pregled liste kurseva i prijavljenih polaznika  
-* Swing GUI za jednostavno upravljanje  
-* Jasno razdvojeni slojevi aplikacije: model, CRUD, GUI  
+## Technologies
 
+Java 21, Swing, JPA 2.2, Hibernate, Oracle Database, Eclipse.
 
----
+## Project structure
 
-## Kako pokrenuti
-1. Kloniraj repo:  
-```
-git clone https://github.com/lazarristivojevic/skola-jezika-course-management-app.git
-```
-2. Otvori projekat u Eclipse ili IntelliJ IDEA i pokreni glavnu klasu `Main.java`.
+| Package | Purpose |
+| --- | --- |
+| model | JPA entities for courses, students, instructors, levels, enrolments and assessments |
+| crud | Database operations and queries |
+| gui | Swing windows and dialogs |
+| utils | EntityManager configuration |
+| main | Console example for listing course participants |
 
----
+## Running the application
 
-## Autor
-Lazar Ristivojević – student završne godine IT, junior developer  
-LinkedIn: [lazar-ristivojevic](https://www.linkedin.com/in/lazar-ristivojevic-968675338/)  
-GitHub: [lazarristivojevic](https://github.com/lazarristivojevic)
+1. Clone the repository.
+2. Import the existing Java project into Eclipse using JDK 21.
+3. Configure the Hibernate/JPA 2.2 libraries and Oracle JDBC driver in the project build path.
+4. Prepare an Oracle database with the tables and data required by the JPA entities. The original project used a university database; a standalone database setup script is not included.
+5. Set the environment variables DB_URL, DB_USER and DB_PASSWORD in the Eclipse Run Configuration (Environment tab). Use your own database credentials. Example URL: `jdbc:oracle:thin:@localhost:1521/FREEPDB1`.
+6. Run `gui.GlavniProzor` as a Java application.
+
+The original user interface is in Serbian. The database connection requires a compatible Oracle schema.
+
+## Author
+
+Lazar Ristivojević – Information Technology student
+
+[LinkedIn](https://www.linkedin.com/in/lazar-ristivojevic-968675338/)
