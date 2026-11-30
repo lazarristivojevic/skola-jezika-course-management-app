@@ -39,6 +39,34 @@ Java 21, Swing, JPA 2.2, Hibernate, Oracle Database, Eclipse.
 
 Grafički interfejs je na srpskom jeziku. Za povezivanje je potrebna odgovarajuća Oracle šema.
 
+## Prikaz aplikacije
+
+Originalni snimci ekrana nastali su dok je fakultetska baza bila dostupna. Imena drugih polaznika su prekrivena.
+
+### Glavni meni
+
+![Glavni meni](images/main-window.png)
+
+### Unos polaznika
+
+![Unos polaznika](images/add-student.png)
+
+### Brisanje polaznika
+
+![Brisanje polaznika](images/delete-student.png)
+
+### Upis na kurs
+
+![Upis na kurs](images/enrolment.png)
+
+### Izbor kursa
+
+![Izbor kursa](images/course-selection.png)
+
+### Polaznici kursa
+
+![Polaznici kursa](images/course-students.png)
+
 ## Autor
 
 Lazar Ristivojević – student informacionih tehnologija
